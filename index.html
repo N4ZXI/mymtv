@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MTV Rewind 1990 - Android TV / Tablet APK</title>
+<meta name="description" content="Download MTV Rewind 1990 for Android TV boxes and tablets. Plays the wantmymtv.org Time Machine feed for 1990 fullscreen.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh; background: #000; color: #eee;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background-image: radial-gradient(circle at 50% 0%, #1c1408 0%, #000 60%);
+    display: flex; flex-direction: column; align-items: center; padding: 40px 20px;
+  }
+  .logo { display: flex; align-items: center; gap: 18px; margin-bottom: 26px; }
+  .m {
+    font-family: Impact, "Arial Black", sans-serif; font-size: 92px; line-height: 1;
+    color: #ffd800; text-shadow: 5px 5px 0 #111, -2px -2px 0 #111, 2px -2px 0 #111, -2px 2px 0 #111;
+    position: relative; letter-spacing: -4px;
+  }
+  .tv {
+    position: absolute; right: -36px; bottom: 6px; font-family: "Comic Sans MS", "Segoe Print", cursive;
+    font-weight: 900; font-style: italic; font-size: 50px; color: #e61419;
+    transform: rotate(-8deg); text-shadow: 2px 2px 0 #000;
+  }
+  .titles h1 { font-size: 30px; letter-spacing: .04em; color: #ffd800; }
+  .titles p { font-size: 14px; color: #aaa; letter-spacing: .12em; margin-top: 4px; }
+  .card {
+    width: 100%; max-width: 560px; background: #111; border: 2px solid #ff6b00;
+    border-radius: 12px; padding: 26px; box-shadow: 0 0 40px rgba(255, 107, 0, .25);
+  }
+  h2 { font-size: 20px; margin-bottom: 8px; color: #fff; }
+  .sub { color: #bbb; font-size: 15px; line-height: 1.5; margin-bottom: 20px; }
+  .btn {
+    display: block; width: 100%; text-align: center; text-decoration: none;
+    background: #ffd800; color: #000; font-weight: 800; font-size: 20px;
+    padding: 18px 16px; border-radius: 10px; letter-spacing: .02em;
+    border: 2px solid #000; box-shadow: 4px 4px 0 #e61419;
+    transition: transform .12s ease;
+  }
+  .btn:hover, .btn:focus { transform: translate(-2px, -2px); background: #ffe64d; }
+  .meta { margin-top: 12px; font-size: 12px; color: #888; text-align: center; word-break: break-all; }
+  ol, ul { margin: 12px 0 0 20px; color: #ccc; font-size: 14px; line-height: 1.7; }
+  .sec { margin-top: 22px; border-top: 1px solid #2a2a2a; padding-top: 16px; }
+  .sec h3 { font-size: 15px; letter-spacing: .1em; color: #ff6b00; margin-bottom: 4px; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; background: #1d1d1d; padding: 1px 5px; border-radius: 4px; color: #ffd800; }
+  footer { margin-top: 26px; color: #666; font-size: 12px; text-align: center; line-height: 1.6; }
+</style>
+</head>
+<body>
+  <div class="logo">
+    <div class="m">M<span class="tv">TV</span></div>
+    <div class="titles">
+      <h1>MTV REWIND 1990</h1>
+      <p>ANDROID TV &middot; TABLET &middot; 24/7 CHANNEL</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>MTV Rewind 1990</h2>
+    <p class="sub">A fullscreen TV channel for Android TV boxes and tablets. It tunes to the
+      wantmymtv.org Time Machine feed for the year 1990 and plays it like a regular TV channel,
+      with remote-control navigation.</p>
+
+    <a class="btn" href="MTV-Rewind-1990.apk" download>Download APK &darr;</a>
+    <div class="meta">MTV-Rewind-1990.apk &middot; 44 KB &middot; Android 5.0+ &middot; version 1.0</div>
+
+    <div class="sec">
+      <h3>REMOTE CONTROLS</h3>
+      <ul>
+        <li><b>&#9664; &#9654;</b> previous / next video</li>
+        <li><b>&#9650; &#9660;</b> channel up / down</li>
+        <li><b>OK</b> channel guide (Time Machine is set to 1990)</li>
+        <li><b>PLAY/PAUSE</b>, <b>FF/REW</b> pause and seek</li>
+        <li><b>BACK</b> close the guide. Press BACK twice to exit the app.</li>
+      </ul>
+    </div>
+
+    <div class="sec">
+      <h3>INSTALL</h3>
+      <ol>
+        <li>Download the APK on the TV box or tablet.</li>
+        <li>Open the file. If Android asks, allow "install unknown apps" for your file manager or browser.</li>
+        <li>Launch <b>MTV Rewind 1990</b> from the TV home screen or app list.</li>
+      </ol>
+      <p class="sub" style="margin:10px 0 0">Or from a computer with ADB:</p>
+      <p class="sub" style="margin:2px 0 0"><code>adb install -r MTV-Rewind-1990.apk</code></p>
+    </div>
+
+    <div class="sec">
+      <h3>NOTES</h3>
+      <ul>
+        <li>Needs an internet connection. The app shows "NO SIGNAL" and retries when offline.</li>
+        <li>Video comes from wantmymtv.org (a third-party site). Playback depends on that site.</li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    The app source is kept in a private repository.<br>
+    Look for the classic yellow M and red TV on your home screen.
+  </footer>
+</body>
+</html>
