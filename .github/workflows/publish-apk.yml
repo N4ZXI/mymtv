@@ -29,19 +29,19 @@ jobs:
           set -euo pipefail
           curl -fsSL --retry 3 -o MTV-Rewind-1990.apk "https://litter.catbox.moe/jijz16.apk"
           echo "7f30ec1baeddf3fd87904ab0451eb3b282078373935d28390e731e401f3cf1e3  MTV-Rewind-1990.apk" | sha256sum -c -
-      - name: Update files
+      - name: Commit APK
         run: |
           set -euo pipefail
-          sed -i 's/50f7708f27839f8717088680a5b88f6a85d8bc747e5b07a878ed1321706f9e00/7f30ec1baeddf3fd87904ab0451eb3b282078373935d28390e731e401f3cf1e3/' .github/workflows/pages.yml
-          sed -i 's/44 KB/45 KB/' index.html
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add MTV-Rewind-1990.apk
+          git commit -m "Update APK for smoother playback on older TV boxes"
+          git push origin HEAD:main
+      - name: Build site
+        run: |
           mkdir -p _site
           cp index.html _site/index.html
           cp MTV-Rewind-1990.apk _site/MTV-Rewind-1990.apk
-          git config user.name github-actions[bot]
-          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add MTV-Rewind-1990.apk index.html .github/workflows/pages.yml
-          git commit -m "Update APK for smoother playback on older TV boxes"
-          git push origin HEAD:main
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
