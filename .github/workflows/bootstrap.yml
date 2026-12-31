@@ -1,0 +1,28 @@
+name: Bootstrap APK binary
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download APK from staging copy
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -o MTV-Rewind-1990.apk https://files.catbox.moe/pd1tgf.apk
+          echo "50f7708f27839f8717088680a5b88f6a85d8bc747e5b07a878ed1321706f9e00  MTV-Rewind-1990.apk" | sha256sum -c -
+      - name: Commit APK and remove staging parts
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -r -q parts
+          git rm -q .github/workflows/bootstrap.yml
+          git add MTV-Rewind-1990.apk
+          git commit -m "Add APK binary and remove base64 staging parts"
+          git push
