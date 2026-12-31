@@ -26,7 +26,7 @@ jobs:
       - name: Check APK
         run: |
           set -euo pipefail
-          echo "50f7708f27839f8717088680a5b88f6a85d8bc747e5b07a878ed1321706f9e00  MTV-Rewind-1990.apk" | sha256sum -c -
+          echo "7f30ec1baeddf3fd87904ab0451eb3b282078373935d28390e731e401f3cf1e3  MTV-Rewind-1990.apk" | sha256sum -c -
           ls -l MTV-Rewind-1990.apk
 
       - name: Collect site files
